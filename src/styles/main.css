@@ -336,11 +336,11 @@ h1,h2,h3,h4 { font-family: var(--font-display); font-weight: 700; letter-spacing
 .msg.is-visible { animation: msgIn .5s var(--ease) forwards; animation-delay: calc(var(--i) * .12s); }
 @keyframes msgIn { to { opacity: 1; transform: none; } }
 .msg--in { align-self: flex-start; background: var(--surface-2); border: 1px solid var(--line); border-bottom-left-radius: 6px; }
-.msg--out { align-self: flex-end; color: #092137; background: linear-gradient(120deg, var(--cyan), var(--blue)); border-bottom-right-radius: 6px; }
+.msg--out { align-self: flex-end; color: #092137; background: var(--cyan); border-bottom-right-radius: 6px; }
 .msg__title { font-family: var(--font-display); font-weight: 600; font-size: 14.5px; margin-bottom: 4px; }
 .msg__text { color: var(--muted); }
 .msg--out .msg__text { color: #092137; font-weight: 500; }
-.msg__time { display: block; text-align: right; font-size: 10.5px; margin-top: 3px; opacity: .7; font-family: var(--font-mono); }
+.msg__time { display: block; text-align: right; font-size: 10.5px; margin-top: 3px; font-family: var(--font-mono); }
 .msg__ok { color: var(--mint); }
 
 .msg__kb { display: flex; flex-direction: column; gap: 7px; margin-top: 11px; }
